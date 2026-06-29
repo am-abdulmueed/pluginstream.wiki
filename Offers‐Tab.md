@@ -248,8 +248,3 @@ US, CA, GB, AU, NZ, DE, FR, IN, BR, MX
 ```
 
 ---
-
-<p align="center">
-📺 <strong>ProTube</strong> — Licensed under MIT License © 2026 Abdul Mueed
-
-</p>
