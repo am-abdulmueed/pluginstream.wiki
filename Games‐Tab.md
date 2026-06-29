@@ -269,8 +269,3 @@ The `games_final_lite.json` is produced by PowerShell and Batch scripts that opt
 - RecyclerView uses **DiffUtil** for efficient list updates
 
 ---
-
-<p align="center">
-📺 <strong>ProTube</strong> — Licensed under MIT License © 2026 Abdul Mueed
-
-</p>
