@@ -82,7 +82,3 @@ This APK is verified clean — **0/95** on VirusTotal. No malware, no trackers.
 
 ---
 
-<p align="center">
-📺 <strong>ProTube</strong> — Licensed under MIT License © 2026 Abdul Mueed
-
-</p>
